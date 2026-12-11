@@ -44,6 +44,9 @@ times, rounded up to the half hour. Meetings are counted as half an hour.
 | 17 Nov 2026 | 1.5 | Playable view, combat scripts in `dart_eval`, events and score, preparing for the meeting | #1, #2, #3, #12, AD-17 to AD-19 | Game playable, FR-M2 demo |
 | 17 Nov 2026 | 0.5 | Supervisor meeting 7 | Meeting 7 | Focus on directions C and D |
 | 17 Nov 2026 | 0.5 | Writing supervisor meeting minutes, creating issues, updating the time log | Meeting 7, #37 to #43 | Minutes and Sprint updated |
+| 1 Dec 2026 | 2.0 | Preparing the interview questions and the ethics checklist for the supervisor meeting | Meeting 8, #25, #39 | Questions and checklist ready to review |
+| 1 Dec 2026 | 0.5 | Supervisor meeting 8 | Meeting 8 | Ethics checklist and interview questions reviewed |
+| 11 Dec 2026 | 2.0 | Writing the status report and the Meeting 8 minutes, updating the time log, publishing the wiki | #22, #23, Meeting 8 | Status report drafted, minutes published |
 
 ## Weekly summaries
 
@@ -58,6 +61,8 @@ times, rounded up to the half hour. Meetings are counted as half an hour.
 | 2 Nov 2026 | 5.0 | Repository, requirements, backlog, Meeting 6 |
 | 9 Nov 2026 | 4.0 | Game architecture, first Flutter code |
 | 16 Nov 2026 | 6.5 | Model, engine, view, `dart_eval` combat scripts, events, Meeting 7 |
+| 30 Nov 2026 | 2.5 | Interview questions, ethics checklist, Meeting 8 |
+| 7 Dec 2026 | 2.0 | Status report, Meeting 8 minutes |
 
 ## Suggested activity descriptions
 
@@ -75,5 +80,5 @@ times, rounded up to the half hour. Meetings are counted as half an hour.
 
 ## Cumulative total
 
-**Total recorded hours:** 36.0 (up to 17 November 2026)
+**Total recorded hours:** 40.5 (up to 11 December 2026)
 
