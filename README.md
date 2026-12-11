@@ -19,6 +19,7 @@ docs/                    ALL documentation sources: edit only these
   timelog.md             hours spent
   requirements/          functional requirements (LaTeX)
   meetings/              supervisor meeting minutes (LaTeX) and template
+  status-report/         Semester 1 status report (LaTeX)
   research/              early research notes and references
   wiki-home.md           source of the wiki home page
 

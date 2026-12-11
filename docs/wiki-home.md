@@ -11,6 +11,7 @@ time log, and supervisor meeting minutes.
 - [Project Direction and Exploration Roadmap](Project-Direction): research options and directions
 - [Functional Requirements](Functional-Requirements): user stories and acceptance criteria
 - [Time Log](Time-Log)
+- [Status Report (December 2026)](Status-Report)
 
 ## Meeting minutes
 
@@ -21,6 +22,7 @@ time log, and supervisor meeting minutes.
 - [Meeting 5](Meeting-05)
 - [Meeting 6](Meeting-06)
 - [Meeting 7](Meeting-07)
+- [Meeting 8](Meeting-08)
 
 ## Where these pages come from
 

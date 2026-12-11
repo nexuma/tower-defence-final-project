@@ -14,7 +14,8 @@ PDF_DIR   := $(BUILD_DIR)/pdf
 WIKI_DIR  := $(BUILD_DIR)/wiki
 
 MEETINGS      := $(wildcard docs/meetings/meeting_[0-9][0-9]_minutes.tex)
-LATEX_SOURCES := $(wildcard docs/requirements/*.tex) $(MEETINGS) \
+LATEX_SOURCES := $(wildcard docs/requirements/*.tex) $(wildcard docs/ethics/*.tex) \
+	$(wildcard docs/status-report/*.tex) $(MEETINGS) \
 	docs/meetings/meeting_minutes_template.tex
 PDFS := $(patsubst docs/%.tex,$(PDF_DIR)/%.pdf,$(LATEX_SOURCES))
 
@@ -25,6 +26,7 @@ WIKI_PAGES := $(WIKI_DIR)/Home.md \
 	$(WIKI_DIR)/Project-Direction.md \
 	$(WIKI_DIR)/Time-Log.md \
 	$(WIKI_DIR)/Functional-Requirements.md \
+	$(WIKI_DIR)/Status-Report.md \
 	$(patsubst docs/meetings/meeting_%_minutes.tex,$(WIKI_DIR)/Meeting-%.md,$(MEETINGS))
 
 # Rewrites links between source files into links between wiki pages.
@@ -90,6 +92,11 @@ $(WIKI_DIR)/Time-Log.md: docs/timelog.md
 # --- Wiki pages: LaTeX sources (converted with pandoc) ------------------------
 
 $(WIKI_DIR)/Functional-Requirements.md: docs/requirements/functional_requirements.tex
+	@mkdir -p $(@D)
+	@$(GENERATED_NOTE)
+	pandoc -f latex -t gfm --wrap=none $< >> $@
+
+$(WIKI_DIR)/Status-Report.md: docs/status-report/status_report.tex
 	@mkdir -p $(@D)
 	@$(GENERATED_NOTE)
 	pandoc -f latex -t gfm --wrap=none $< >> $@
